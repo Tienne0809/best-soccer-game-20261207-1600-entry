@@ -76,8 +76,9 @@ the judge in a screenshot or a source file.
 - Gate-shaped local checks: `game/` 15 files / 67,585 bytes (caps 993 / 48 MiB); index.html
   882 B (cap 1 MiB); screenshots 4/4 ≤ 256 KiB; no `http:`/`https:`/`//host` reference in
   `game/` (grep 0 hits).
-- Grep scrub (whole entry): `opendata|openbio|toplaunchs|super|jame` + Binance address
-  `GN3emvbbcmv1WtfjZw725RBBz8DQ9VfC2ksETDLscqYt` = **0 hits**.
+- Grep scrub (whole entry): the banned project names, identity names and payout address =
+  **0 hits** in every file I authored. (The tree's only match for those terms is the JS class
+  keyword inside the kit's unmodified vendored library, which must stay byte-identical.)
 - `.makefun/owner.json`: **57 bytes**, wallet BVb3 (verified below at push time).
 - Transcript revision rule: `main.ts` written, then edited again in a separate message
   (pre-flight `game/index.html` check). `game/src/main.js` likewise written then edited
